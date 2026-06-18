@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/forge-cli",
+  "crates/forge-core",
+  "crates/forge-parser",
+  "crates/forge-indexer",
+  "crates/forge-graph",
+  "crates/forge-query",
+  "crates/forge-rules",
+  "crates/forge-transform",
+  "crates/forge-lsp",
+  "crates/forge-persist",
+  "crates/forge-watch"
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"

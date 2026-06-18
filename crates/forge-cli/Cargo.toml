@@ -1,0 +1,16 @@
+[package]
+name = "forge-cli"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[[bin]]
+name = "forge"
+path = "src/main.rs"
+
+[dependencies]
+forge-graph = { path = "../forge-graph" }
+forge-indexer = { path = "../forge-indexer" }
+forge-parser = { path = "../forge-parser" }
+forge-query = { path = "../forge-query" }
+forge-rules = { path = "../forge-rules" }

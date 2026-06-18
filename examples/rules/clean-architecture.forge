@@ -1,0 +1,1 @@
+(rule :name "no-circular-deps" :severity :error :check (empty? (find-cycles :kind :module)))

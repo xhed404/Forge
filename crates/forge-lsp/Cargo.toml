@@ -1,0 +1,5 @@
+[package]
+name = "forge-lsp"
+edition.workspace = true
+license.workspace = true
+version.workspace = true

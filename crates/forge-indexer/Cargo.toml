@@ -1,0 +1,9 @@
+[package]
+name = "forge-indexer"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+forge-core = { path = "../forge-core" }
+forge-parser = { path = "../forge-parser" }
